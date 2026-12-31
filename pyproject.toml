@@ -1,0 +1,42 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "modwt"
+version = "0.3.0"
+description = "Maximal overlap discrete wavelet transform (MODWT) for any signal length, with MRA, wavelet statistics and leak-free forecasting features"
+readme = "README.md"
+license = "MIT"
+authors = [{ name = "Anoop Sasikumar" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.22", "scipy>=1.8", "PyWavelets>=1.4"]
+keywords = ["wavelet", "MODWT", "time series", "multiresolution analysis", "wavelet variance"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Science/Research",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://github.com/anoopsasikumar/modwt"
+Documentation = "https://anoopsasikumar.github.io/modwt/"
+Issues = "https://github.com/anoopsasikumar/modwt/issues"
+Changelog = "https://github.com/anoopsasikumar/modwt/blob/main/CHANGELOG.md"
+
+[project.optional-dependencies]
+test = ["pytest", "pandas", "scikit-learn>=1.2", "matplotlib>=3.5"]
+pandas = ["pandas"]
+forecast = ["scikit-learn>=1.2"]
+plot = ["matplotlib>=3.5"]
+torch = ["torch>=2.0"]
+all = ["pandas", "scikit-learn>=1.2", "matplotlib>=3.5", "torch>=2.0"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["/site", "/.github"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/modwt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

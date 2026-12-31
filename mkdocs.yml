@@ -1,0 +1,47 @@
+site_name: modwt
+site_description: The maximal overlap discrete wavelet transform for Python
+site_author: Anoop Sasikumar
+repo_url: https://github.com/anoopsasikumar/modwt
+repo_name: anoopsasikumar/modwt
+site_url: https://anoopsasikumar.github.io/modwt/
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    - scheme: default
+      primary: blue
+      toggle:
+        icon: material/brightness-7
+        name: Dark mode
+    - scheme: slate
+      primary: blue
+      toggle:
+        icon: material/brightness-4
+        name: Light mode
+
+nav:
+  - Home: index.md
+  - User guide:
+      - The transform: transform.md
+      - Wavelets: wavelets.md
+      - Statistics: statistics.md
+      - Forecasting: forecasting.md
+      - Plotting: plotting.md
+      - PyTorch and GPUs: pytorch.md
+  - Validation: validation.md
+  - API reference: api.md
+  - FAQ: faq.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.highlight
+  - pymdownx.superfences

@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "modwt: the maximal overlap discrete wavelet transform for Python"
+version: 0.3.0
+date-released: 2026-12-23
+license: MIT
+repository-code: "https://github.com/anoopsasikumar/modwt"
+authors:
+  - family-names: "Sasikumar"
+    given-names: "Anoop"
+references:
+  - type: book
+    title: "Wavelet Methods for Time Series Analysis"
+    authors:
+      - family-names: Percival
+        given-names: Donald B.
+      - family-names: Walden
+        given-names: Andrew T.
+    year: 2000
+    publisher:
+      name: Cambridge University Press

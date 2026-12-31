@@ -1,0 +1,2 @@
+- [ ] Tests added or updated, and `pytest` passes
+- [ ] Manual (`docs/`) and `CHANGELOG.md` updated if behaviour changed
