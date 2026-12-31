@@ -2,9 +2,9 @@
 
 [![tests](https://github.com/anoopsasikumar/modwt/actions/workflows/tests.yml/badge.svg)](https://github.com/anoopsasikumar/modwt/actions/workflows/tests.yml)
 [![docs](https://github.com/anoopsasikumar/modwt/actions/workflows/docs.yml/badge.svg)](https://anoopsasikumar.github.io/modwt/)
-[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/anoopsasikumar/modwt/blob/main/LICENSE)
 
-**[User manual](https://anoopsasikumar.github.io/modwt/)** (also readable in [`docs/`](docs/index.md))
+**[User manual](https://anoopsasikumar.github.io/modwt/)** (also readable in [`docs/`](https://github.com/anoopsasikumar/modwt/blob/main/docs/index.md))
 
 The maximal overlap discrete wavelet transform (MODWT) for Python, done the
 way Percival & Walden define it, with the statistics and forecasting tools
@@ -174,8 +174,8 @@ P.plot_wcorr_rolling(M.wcorr_rolling(w, wy, "la8", window=160))
 
 | | |
 |---|---|
-| ![wavelet variance](docs/images/wvar.png) | ![cross-correlation](docs/images/wxcorr.png) |
-| ![MODWT coefficients](docs/images/modwt.png) | ![rolling correlation](docs/images/rolling.png) |
+| ![wavelet variance](https://raw.githubusercontent.com/anoopsasikumar/modwt/main/docs/images/wvar.png) | ![cross-correlation](https://raw.githubusercontent.com/anoopsasikumar/modwt/main/docs/images/wxcorr.png) |
+| ![MODWT coefficients](https://raw.githubusercontent.com/anoopsasikumar/modwt/main/docs/images/modwt.png) | ![rolling correlation](https://raw.githubusercontent.com/anoopsasikumar/modwt/main/docs/images/rolling.png) |
 
 `examples/make_figures.py` regenerates these.
 
