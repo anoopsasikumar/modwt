@@ -18,7 +18,7 @@ It gives you:
 
 ## Installation
 
-modwt needs Python 3.9 or newer.
+modwt needs Python 3.10 or newer.
 
 ```bash
 pip install modwt                # core: numpy, scipy, PyWavelets

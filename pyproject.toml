@@ -9,7 +9,7 @@ description = "Maximal overlap discrete wavelet transform (MODWT) for any signal
 readme = "README.md"
 license = "MIT"
 authors = [{ name = "Anoop Sasikumar" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = ["numpy>=1.22", "scipy>=1.8", "PyWavelets>=1.4"]
 keywords = ["wavelet", "MODWT", "time series", "multiresolution analysis", "wavelet variance"]
 classifiers = [
